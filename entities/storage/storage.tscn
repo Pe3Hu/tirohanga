@@ -1,0 +1,66 @@
+[gd_scene load_steps=4 format=3 uid="uid://c4rvuqfgbyyh0"]
+
+[ext_resource type="Script" uid="uid://bdel4l3cryb2t" path="res://entities/storage/storage.gd" id="1_ytba6"]
+[ext_resource type="PackedScene" uid="uid://1f73e0xhwu06" path="res://entities/storage/token/token.tscn" id="2_j6p3r"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_j6p3r"]
+
+[node name="Storage" type="PanelContainer"]
+theme_override_styles/panel = SubResource("StyleBoxEmpty_j6p3r")
+script = ExtResource("1_ytba6")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+layout_mode = 2
+theme_override_constants/separation = 10
+alignment = 1
+
+[node name="OreTokens" type="VBoxContainer" parent="VBoxContainer"]
+layout_mode = 2
+theme_override_constants/separation = 0
+alignment = 1
+
+[node name="CopperToken" parent="VBoxContainer/OreTokens" instance=ExtResource("2_j6p3r")]
+unique_name_in_owner = true
+layout_mode = 2
+type = 1
+value = 10.0
+
+[node name="SilverToken" parent="VBoxContainer/OreTokens" instance=ExtResource("2_j6p3r")]
+unique_name_in_owner = true
+layout_mode = 2
+type = 2
+
+[node name="GoldToken" parent="VBoxContainer/OreTokens" instance=ExtResource("2_j6p3r")]
+unique_name_in_owner = true
+layout_mode = 2
+type = 3
+
+[node name="MannerTokens" type="VBoxContainer" parent="VBoxContainer"]
+layout_mode = 2
+theme_override_constants/separation = 0
+alignment = 1
+
+[node name="InspirationToken" parent="VBoxContainer/MannerTokens" instance=ExtResource("2_j6p3r")]
+unique_name_in_owner = true
+layout_mode = 2
+type = 4
+
+[node name="CompulsionToken" parent="VBoxContainer/MannerTokens" instance=ExtResource("2_j6p3r")]
+unique_name_in_owner = true
+layout_mode = 2
+type = 5
+
+[node name="CauseToken" type="VBoxContainer" parent="VBoxContainer"]
+layout_mode = 2
+theme_override_constants/separation = 0
+alignment = 1
+
+[node name="DreamToken" parent="VBoxContainer/CauseToken" instance=ExtResource("2_j6p3r")]
+unique_name_in_owner = true
+layout_mode = 2
+type = 6
+
+[node name="SinToken" parent="VBoxContainer/CauseToken" instance=ExtResource("2_j6p3r")]
+unique_name_in_owner = true
+layout_mode = 2
+type = 7

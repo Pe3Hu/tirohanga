@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="WorkerResource" load_steps=3 format=3 uid="uid://4oajk3s4hoip"]
+
+[ext_resource type="Script" uid="uid://xrccn47qg45a" path="res://entities/city/consumable/consumable_resource.gd" id="1_tlldw"]
+[ext_resource type="Script" uid="uid://cgomrwnc7d6de" path="res://entities/city/worker/worker_resource.gd" id="4_rt12b"]
+
+[resource]
+script = ExtResource("4_rt12b")
+career = 12
+metadata/_custom_type_script = "uid://cgomrwnc7d6de"

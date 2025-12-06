@@ -1,0 +1,8 @@
+[gd_resource type="Resource" script_class="DiceResource" load_steps=2 format=3 uid="uid://dghk2j820nupb"]
+
+[ext_resource type="Script" uid="uid://oxvn880nu6wb" path="res://entities/city/dice/dice.gd" id="1_kudyq"]
+
+[resource]
+script = ExtResource("1_kudyq")
+values = Array[int]([1, 3, 5, 6, 7, 8])
+metadata/_custom_type_script = "uid://oxvn880nu6wb"

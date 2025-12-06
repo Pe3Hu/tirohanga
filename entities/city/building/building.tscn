@@ -1,0 +1,23 @@
+[gd_scene load_steps=5 format=3 uid="uid://dnbcdqav77mww"]
+
+[ext_resource type="Texture2D" uid="uid://crn86ir408gcd" path="res://assets/icon.svg" id="1_52fms"]
+[ext_resource type="Script" uid="uid://b8maum2kh0qjh" path="res://entities/city/building/building.gd" id="1_op613"]
+[ext_resource type="Resource" uid="uid://bw3acrvnyxu5m" path="res://entities/city/building/resources/yard.tres" id="2_mu5ln"]
+[ext_resource type="PackedScene" uid="uid://otbd1rhifjyb" path="res://entities/city/building/conveyor/conveyor.tscn" id="2_ok2po"]
+
+[node name="Building" type="Node2D"]
+script = ExtResource("1_op613")
+conveyor_scene = ExtResource("2_ok2po")
+resource = ExtResource("2_mu5ln")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_52fms")
+
+[node name="EfficiencyTimer" type="Timer" parent="."]
+unique_name_in_owner = true
+autostart = true
+
+[node name="Conveyors" type="Node2D" parent="."]
+unique_name_in_owner = true
+
+[connection signal="timeout" from="EfficiencyTimer" to="." method="_on_efficiency_timer_timeout"]

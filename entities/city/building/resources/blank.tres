@@ -1,0 +1,37 @@
+[gd_resource type="Resource" script_class="BuildingResource" load_steps=9 format=3 uid="uid://b1arif7iqsp7s"]
+
+[ext_resource type="Script" uid="uid://cpnc3rapnmmei" path="res://entities/city/workplace/component_resource.gd" id="1_yd7sd"]
+[ext_resource type="Script" uid="uid://cdmvtv42s66xa" path="res://entities/city/building/building_resource.gd" id="2_7gcgi"]
+[ext_resource type="Script" uid="uid://b0slhb2u22pna" path="res://entities/city/workplace/workplace_resource.gd" id="3_g3bx5"]
+[ext_resource type="Resource" uid="uid://dp7dhh41q0yqp" path="res://entities/city/dice/dice_10.tres" id="4_7gcgi"]
+
+[sub_resource type="Resource" id="Resource_afmgy"]
+script = ExtResource("1_yd7sd")
+type = 1
+default_value = 50.0
+metadata/_custom_type_script = "uid://cpnc3rapnmmei"
+
+[sub_resource type="Resource" id="Resource_yd7sd"]
+script = ExtResource("1_yd7sd")
+type = 2
+default_value = 6.0
+metadata/_custom_type_script = "uid://cpnc3rapnmmei"
+
+[sub_resource type="Resource" id="Resource_g3bx5"]
+script = ExtResource("1_yd7sd")
+type = 2
+default_value = 0.0
+metadata/_custom_type_script = "uid://cpnc3rapnmmei"
+
+[sub_resource type="Resource" id="Resource_7gcgi"]
+script = ExtResource("3_g3bx5")
+efficiency = SubResource("Resource_yd7sd")
+equipment = SubResource("Resource_g3bx5")
+dice = ExtResource("4_7gcgi")
+metadata/_custom_type_script = "uid://b0slhb2u22pna"
+
+[resource]
+script = ExtResource("2_7gcgi")
+workplaces = Array[ExtResource("3_g3bx5")]([SubResource("Resource_7gcgi")])
+quota = SubResource("Resource_afmgy")
+metadata/_custom_type_script = "uid://cdmvtv42s66xa"

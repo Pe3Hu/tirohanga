@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://bcma41qblp4l3"]
+
+[ext_resource type="Script" uid="uid://ty048f5ldbue" path="res://entities/city/worker/worker.gd" id="1_ltf0l"]
+
+[node name="Worker" type="Node2D"]
+script = ExtResource("1_ltf0l")

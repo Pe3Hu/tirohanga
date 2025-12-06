@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="WorkerResource" load_steps=7 format=3 uid="uid://bkdu3ouhoppww"]
+
+[ext_resource type="Script" uid="uid://xrccn47qg45a" path="res://entities/city/consumable/consumable_resource.gd" id="1_p4v57"]
+[ext_resource type="Script" uid="uid://cgomrwnc7d6de" path="res://entities/city/worker/worker_resource.gd" id="2_2osbh"]
+[ext_resource type="Script" uid="uid://u41v00e1t7lu" path="res://entities/city/consumable/consumable_cause_resource.gd" id="2_7ly5u"]
+[ext_resource type="Script" uid="uid://75nfeq5gsosb" path="res://entities/city/consumable/consumable_ore_resource.gd" id="3_7ly5u"]
+
+[sub_resource type="Resource" id="Resource_m2x2f"]
+script = ExtResource("2_7ly5u")
+type = 7
+metadata/_custom_type_script = "uid://u41v00e1t7lu"
+
+[sub_resource type="Resource" id="Resource_asn3v"]
+script = ExtResource("3_7ly5u")
+type = 1
+metadata/_custom_type_script = "uid://75nfeq5gsosb"
+
+[resource]
+script = ExtResource("2_2osbh")
+career = 11
+inputs = Array[ExtResource("1_p4v57")]([SubResource("Resource_m2x2f"), SubResource("Resource_asn3v")])
+metadata/_custom_type_script = "uid://cgomrwnc7d6de"

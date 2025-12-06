@@ -1,0 +1,47 @@
+[gd_resource type="Resource" script_class="BuildingResource" load_steps=12 format=3 uid="uid://bw3acrvnyxu5m"]
+
+[ext_resource type="Script" uid="uid://cs7pkonxdpvul" path="res://entities/city/building/conveyor/conveyor_resource.gd" id="1_g006d"]
+[ext_resource type="Script" uid="uid://cpnc3rapnmmei" path="res://entities/city/workplace/component_resource.gd" id="1_nqjrq"]
+[ext_resource type="Script" uid="uid://cdmvtv42s66xa" path="res://entities/city/building/building_resource.gd" id="2_g006d"]
+[ext_resource type="Script" uid="uid://b0slhb2u22pna" path="res://entities/city/workplace/workplace_resource.gd" id="3_rj0e6"]
+[ext_resource type="Resource" uid="uid://dp7dhh41q0yqp" path="res://entities/city/dice/dice_10.tres" id="4_1y3g7"]
+[ext_resource type="Resource" uid="uid://bkdu3ouhoppww" path="res://entities/city/worker/resources/hunter.tres" id="5_5h6w0"]
+
+[sub_resource type="Resource" id="Resource_rj0e6"]
+script = ExtResource("1_nqjrq")
+type = 1
+default_value = 2.0
+metadata/_custom_type_script = "uid://cpnc3rapnmmei"
+
+[sub_resource type="Resource" id="Resource_1y3g7"]
+script = ExtResource("1_g006d")
+quota = SubResource("Resource_rj0e6")
+token = 1
+metadata/_custom_type_script = "uid://cs7pkonxdpvul"
+
+[sub_resource type="Resource" id="Resource_yd7sd"]
+script = ExtResource("1_nqjrq")
+type = 2
+default_value = 6.0
+metadata/_custom_type_script = "uid://cpnc3rapnmmei"
+
+[sub_resource type="Resource" id="Resource_g3bx5"]
+script = ExtResource("1_nqjrq")
+type = 2
+default_value = 0.0
+metadata/_custom_type_script = "uid://cpnc3rapnmmei"
+
+[sub_resource type="Resource" id="Resource_7gcgi"]
+script = ExtResource("3_rj0e6")
+worker = ExtResource("5_5h6w0")
+efficiency = SubResource("Resource_yd7sd")
+equipment = SubResource("Resource_g3bx5")
+dice = ExtResource("4_1y3g7")
+metadata/_custom_type_script = "uid://b0slhb2u22pna"
+
+[resource]
+script = ExtResource("2_g006d")
+decor = 11
+workplaces = Array[ExtResource("3_rj0e6")]([SubResource("Resource_7gcgi")])
+conveyors = Array[ExtResource("1_g006d")]([SubResource("Resource_1y3g7")])
+metadata/_custom_type_script = "uid://cdmvtv42s66xa"

@@ -1,0 +1,22 @@
+[gd_scene load_steps=3 format=3 uid="uid://1f73e0xhwu06"]
+
+[ext_resource type="Script" uid="uid://c5ta0cov7xa3q" path="res://entities/storage/token/token.gd" id="1_hx7c8"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_hx7c8"]
+bg_color = Color(0.4236506, 0.42365065, 0.42365053, 1)
+
+[node name="Token" type="PanelContainer"]
+custom_minimum_size = Vector2(105, 0)
+theme_override_styles/panel = SubResource("StyleBoxFlat_hx7c8")
+script = ExtResource("1_hx7c8")
+
+[node name="TypeLabel" type="Label" parent="."]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 0
+
+[node name="ValueLabel" type="Label" parent="."]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 8
+text = "0.00"
