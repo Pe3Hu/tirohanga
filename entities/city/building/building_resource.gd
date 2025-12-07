@@ -11,6 +11,16 @@ extends Resource
 
 
 
+func get_consumables_for_workplaces() -> Array:
+	var consumables = []
+	
+	for input in workplaces.front().worker.inputs:
+		var consumable = input.duplicate()
+		consumable.value *= workplaces.size()
+		consumables.append(consumable)
+	
+	return consumables
+	
 func get_workplaces_roll_sum() -> float:
 	var sum: float = 0
 	

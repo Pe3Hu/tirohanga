@@ -5,7 +5,7 @@ extends Node
 enum Ore{
 	ANY = 0,
 	COPPER = 1,
-	SILVE = 2,
+	SILVER = 2,
 	GOLD = 3
 }
 
@@ -25,19 +25,19 @@ enum Cause{
 #region output
 enum Golem{
 	NONE = 0,
-	I = 1,
-	II = 2,
-	III = 3,
-	IV = 4,
-	V = 5,
+	I = 51,
+	II = 52,
+	III = 53,
+	IV = 54,
+	V = 55,
 }
 
 enum Choise{
 	NONE = 0,
-	SORCERY = 6,
-	ENCHANTMENT = 7,
-	CONSTRUCTION = 8,
-	EVOLUTION = 9,
+	SORCERY = 56,
+	ENCHANTMENT = 57,
+	CONSTRUCTION = 58,
+	EVOLUTION = 59,
 }
 #endregion
 
@@ -67,7 +67,19 @@ enum Token{
 	INSPIRATION = 4,
 	COMPULSION = 5,
 	DREAM = 6,
-	SIN = 7
+	SIN = 7,
+	SLAVE = 8,
+	MASTER = 9,
+	GENIUS = 10,
+	I = 51,
+	II = 52,
+	III = 53,
+	IV = 54,
+	V = 55,
+	SORCERY = 56,
+	ENCHANTMENT = 57,
+	CONSTRUCTION = 58,
+	EVOLUTION = 59,
 }
 
 #region worker

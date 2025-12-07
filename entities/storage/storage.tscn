@@ -9,58 +9,119 @@
 theme_override_styles/panel = SubResource("StyleBoxEmpty_j6p3r")
 script = ExtResource("1_ytba6")
 
-[node name="VBoxContainer" type="VBoxContainer" parent="."]
+[node name="HBoxContainer" type="HBoxContainer" parent="."]
 layout_mode = 2
-theme_override_constants/separation = 10
-alignment = 1
 
-[node name="OreTokens" type="VBoxContainer" parent="VBoxContainer"]
+[node name="GolemsTokens" type="VBoxContainer" parent="HBoxContainer"]
 layout_mode = 2
 theme_override_constants/separation = 0
 alignment = 1
 
-[node name="CopperToken" parent="VBoxContainer/OreTokens" instance=ExtResource("2_j6p3r")]
+[node name="IToken" parent="HBoxContainer/GolemsTokens" instance=ExtResource("2_j6p3r")]
+unique_name_in_owner = true
+layout_mode = 2
+type = 51
+
+[node name="IIToken" parent="HBoxContainer/GolemsTokens" instance=ExtResource("2_j6p3r")]
+unique_name_in_owner = true
+layout_mode = 2
+type = 52
+
+[node name="IIIToken" parent="HBoxContainer/GolemsTokens" instance=ExtResource("2_j6p3r")]
+unique_name_in_owner = true
+layout_mode = 2
+type = 53
+
+[node name="IVToken" parent="HBoxContainer/GolemsTokens" instance=ExtResource("2_j6p3r")]
+unique_name_in_owner = true
+layout_mode = 2
+type = 54
+
+[node name="VToken" parent="HBoxContainer/GolemsTokens" instance=ExtResource("2_j6p3r")]
+unique_name_in_owner = true
+layout_mode = 2
+type = 55
+
+[node name="VBoxContainer2" type="VBoxContainer" parent="HBoxContainer"]
+layout_mode = 2
+alignment = 1
+
+[node name="OreTokens" type="VBoxContainer" parent="HBoxContainer/VBoxContainer2"]
+layout_mode = 2
+theme_override_constants/separation = 0
+alignment = 1
+
+[node name="CopperToken" parent="HBoxContainer/VBoxContainer2/OreTokens" instance=ExtResource("2_j6p3r")]
 unique_name_in_owner = true
 layout_mode = 2
 type = 1
 value = 10.0
 
-[node name="SilverToken" parent="VBoxContainer/OreTokens" instance=ExtResource("2_j6p3r")]
+[node name="SilverToken" parent="HBoxContainer/VBoxContainer2/OreTokens" instance=ExtResource("2_j6p3r")]
 unique_name_in_owner = true
 layout_mode = 2
 type = 2
+value = 10.0
 
-[node name="GoldToken" parent="VBoxContainer/OreTokens" instance=ExtResource("2_j6p3r")]
+[node name="GoldToken" parent="HBoxContainer/VBoxContainer2/OreTokens" instance=ExtResource("2_j6p3r")]
 unique_name_in_owner = true
 layout_mode = 2
 type = 3
+value = 10.0
 
-[node name="MannerTokens" type="VBoxContainer" parent="VBoxContainer"]
+[node name="CauseToken" type="VBoxContainer" parent="HBoxContainer/VBoxContainer2"]
 layout_mode = 2
 theme_override_constants/separation = 0
 alignment = 1
 
-[node name="InspirationToken" parent="VBoxContainer/MannerTokens" instance=ExtResource("2_j6p3r")]
-unique_name_in_owner = true
-layout_mode = 2
-type = 4
-
-[node name="CompulsionToken" parent="VBoxContainer/MannerTokens" instance=ExtResource("2_j6p3r")]
-unique_name_in_owner = true
-layout_mode = 2
-type = 5
-
-[node name="CauseToken" type="VBoxContainer" parent="VBoxContainer"]
-layout_mode = 2
-theme_override_constants/separation = 0
-alignment = 1
-
-[node name="DreamToken" parent="VBoxContainer/CauseToken" instance=ExtResource("2_j6p3r")]
+[node name="DreamToken" parent="HBoxContainer/VBoxContainer2/CauseToken" instance=ExtResource("2_j6p3r")]
 unique_name_in_owner = true
 layout_mode = 2
 type = 6
+value = 10.0
 
-[node name="SinToken" parent="VBoxContainer/CauseToken" instance=ExtResource("2_j6p3r")]
+[node name="SinToken" parent="HBoxContainer/VBoxContainer2/CauseToken" instance=ExtResource("2_j6p3r")]
 unique_name_in_owner = true
 layout_mode = 2
 type = 7
+value = 10.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="HBoxContainer"]
+layout_mode = 2
+
+[node name="WorkerTokens" type="VBoxContainer" parent="HBoxContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/separation = 0
+alignment = 1
+
+[node name="SlaveToken" parent="HBoxContainer/VBoxContainer/WorkerTokens" instance=ExtResource("2_j6p3r")]
+unique_name_in_owner = true
+layout_mode = 2
+type = 8
+
+[node name="MasterToken" parent="HBoxContainer/VBoxContainer/WorkerTokens" instance=ExtResource("2_j6p3r")]
+unique_name_in_owner = true
+layout_mode = 2
+type = 9
+
+[node name="GeniusToken" parent="HBoxContainer/VBoxContainer/WorkerTokens" instance=ExtResource("2_j6p3r")]
+unique_name_in_owner = true
+layout_mode = 2
+type = 10
+
+[node name="MannerTokens" type="VBoxContainer" parent="HBoxContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/separation = 0
+alignment = 1
+
+[node name="InspirationToken" parent="HBoxContainer/VBoxContainer/MannerTokens" instance=ExtResource("2_j6p3r")]
+unique_name_in_owner = true
+layout_mode = 2
+type = 4
+value = 10.0
+
+[node name="CompulsionToken" parent="HBoxContainer/VBoxContainer/MannerTokens" instance=ExtResource("2_j6p3r")]
+unique_name_in_owner = true
+layout_mode = 2
+type = 5
+value = 10.0

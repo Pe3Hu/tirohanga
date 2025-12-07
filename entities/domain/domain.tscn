@@ -13,4 +13,5 @@ city = NodePath("City")
 domain = NodePath("..")
 
 [node name="City" parent="." node_paths=PackedStringArray("domain") instance=ExtResource("3_6j01b")]
+position = Vector2(348, 4)
 domain = NodePath("..")

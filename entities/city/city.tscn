@@ -1,13 +1,49 @@
-[gd_scene load_steps=3 format=3 uid="uid://buqoeumrn843s"]
+[gd_scene load_steps=9 format=3 uid="uid://buqoeumrn843s"]
 
 [ext_resource type="Script" uid="uid://bjsgx0phqimvb" path="res://entities/city/city.gd" id="1_rcnio"]
 [ext_resource type="PackedScene" uid="uid://dnbcdqav77mww" path="res://entities/city/building/building.tscn" id="2_vjbef"]
+[ext_resource type="Resource" uid="uid://bw3acrvnyxu5m" path="res://entities/city/building/resources/yard.tres" id="3_3q8xn"]
+[ext_resource type="Resource" uid="uid://48hb7iregdp5" path="res://entities/city/building/resources/library.tres" id="4_bsroj"]
+[ext_resource type="Resource" uid="uid://cybu8qxtxnf0n" path="res://entities/city/building/resources/mine_copper.tres" id="5_o2l28"]
+[ext_resource type="Resource" uid="uid://b04vmdvwc360s" path="res://entities/city/building/resources/mine_silver.tres" id="6_8iwy8"]
+[ext_resource type="Resource" uid="uid://cbdd8xo74ioqu" path="res://entities/city/building/resources/workshop_I.tres" id="7_ecntl"]
+[ext_resource type="Resource" uid="uid://biq2vhexuf6yb" path="res://entities/city/building/resources/workshop_II.tres" id="8_cj67s"]
 
 [node name="City" type="Node2D"]
 script = ExtResource("1_rcnio")
 
 [node name="Buildings" type="Node2D" parent="."]
 
-[node name="Building" parent="Buildings" node_paths=PackedStringArray("city") instance=ExtResource("2_vjbef")]
-position = Vector2(278, 189)
+[node name="Yard" parent="Buildings" node_paths=PackedStringArray("city") instance=ExtResource("2_vjbef")]
+position = Vector2(5, 27)
 city = NodePath("../..")
+resource = ExtResource("3_3q8xn")
+
+[node name="Lodge" parent="Buildings" node_paths=PackedStringArray("city") instance=ExtResource("2_vjbef")]
+position = Vector2(3, 83)
+city = NodePath("../..")
+
+[node name="Library" parent="Buildings" node_paths=PackedStringArray("city") instance=ExtResource("2_vjbef")]
+position = Vector2(5, 142)
+city = NodePath("../..")
+resource = ExtResource("4_bsroj")
+
+[node name="MineCopper" parent="Buildings" node_paths=PackedStringArray("city") instance=ExtResource("2_vjbef")]
+position = Vector2(217, 89)
+city = NodePath("../..")
+resource = ExtResource("5_o2l28")
+
+[node name="MineSilver" parent="Buildings" node_paths=PackedStringArray("city") instance=ExtResource("2_vjbef")]
+position = Vector2(213, 25)
+city = NodePath("../..")
+resource = ExtResource("6_8iwy8")
+
+[node name="WorkshopI" parent="Buildings" node_paths=PackedStringArray("city") instance=ExtResource("2_vjbef")]
+position = Vector2(426, 97)
+city = NodePath("../..")
+resource = ExtResource("7_ecntl")
+
+[node name="WorkshopII" parent="Buildings" node_paths=PackedStringArray("city") instance=ExtResource("2_vjbef")]
+position = Vector2(422, 33)
+city = NodePath("../..")
+resource = ExtResource("8_cj67s")

@@ -1,9 +1,9 @@
+Label
+VBoxContainer
 HBoxContainer
 ProgressBar
 Node2D
 Timer
 Sprite2D
-VBoxContainer
-Label
 PanelContainer
 Node

@@ -1,0 +1,62 @@
+[gd_resource type="Resource" script_class="BuildingResource" load_steps=14 format=3 uid="uid://b04vmdvwc360s"]
+
+[ext_resource type="Script" uid="uid://cs7pkonxdpvul" path="res://entities/city/building/conveyor/conveyor_resource.gd" id="1_cc8tr"]
+[ext_resource type="Script" uid="uid://cpnc3rapnmmei" path="res://entities/city/workplace/component_resource.gd" id="2_8tfli"]
+[ext_resource type="Script" uid="uid://cdmvtv42s66xa" path="res://entities/city/building/building_resource.gd" id="3_ggelu"]
+[ext_resource type="Script" uid="uid://b0slhb2u22pna" path="res://entities/city/workplace/workplace_resource.gd" id="4_qq08l"]
+[ext_resource type="Resource" uid="uid://dp7dhh41q0yqp" path="res://entities/city/dice/dice_10.tres" id="5_vg676"]
+[ext_resource type="Resource" uid="uid://b4jp7dbkaiff5" path="res://entities/city/worker/resources/miner.tres" id="6_t13xy"]
+
+[sub_resource type="Resource" id="Resource_aoke6"]
+script = ExtResource("2_8tfli")
+default_value = 10.0
+metadata/_custom_type_script = "uid://cpnc3rapnmmei"
+
+[sub_resource type="Resource" id="Resource_vmvip"]
+script = ExtResource("1_cc8tr")
+quota = SubResource("Resource_aoke6")
+token = 2
+metadata/_custom_type_script = "uid://cs7pkonxdpvul"
+
+[sub_resource type="Resource" id="Resource_4r11y"]
+script = ExtResource("2_8tfli")
+type = 2
+default_value = 3.0
+metadata/_custom_type_script = "uid://cpnc3rapnmmei"
+
+[sub_resource type="Resource" id="Resource_q3ogt"]
+script = ExtResource("2_8tfli")
+type = 2
+default_value = 0.0
+metadata/_custom_type_script = "uid://cpnc3rapnmmei"
+
+[sub_resource type="Resource" id="Resource_7gcgi"]
+script = ExtResource("4_qq08l")
+worker = ExtResource("6_t13xy")
+efficiency = SubResource("Resource_4r11y")
+equipment = SubResource("Resource_q3ogt")
+dice = ExtResource("5_vg676")
+metadata/_custom_type_script = "uid://b0slhb2u22pna"
+
+[sub_resource type="Resource" id="Resource_s1v85"]
+script = ExtResource("4_qq08l")
+worker = ExtResource("6_t13xy")
+efficiency = SubResource("Resource_4r11y")
+equipment = SubResource("Resource_q3ogt")
+dice = ExtResource("5_vg676")
+metadata/_custom_type_script = "uid://b0slhb2u22pna"
+
+[sub_resource type="Resource" id="Resource_cc8tr"]
+script = ExtResource("4_qq08l")
+worker = ExtResource("6_t13xy")
+efficiency = SubResource("Resource_4r11y")
+equipment = SubResource("Resource_q3ogt")
+dice = ExtResource("5_vg676")
+metadata/_custom_type_script = "uid://b0slhb2u22pna"
+
+[resource]
+script = ExtResource("3_ggelu")
+decor = 15
+workplaces = Array[ExtResource("4_qq08l")]([SubResource("Resource_7gcgi"), SubResource("Resource_s1v85"), SubResource("Resource_cc8tr")])
+conveyors = Array[ExtResource("1_cc8tr")]([SubResource("Resource_vmvip")])
+metadata/_custom_type_script = "uid://cdmvtv42s66xa"

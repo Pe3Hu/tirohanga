@@ -1,9 +1,21 @@
-[gd_resource type="Resource" script_class="WorkerResource" load_steps=3 format=3 uid="uid://4oajk3s4hoip"]
+[gd_resource type="Resource" script_class="WorkerResource" load_steps=7 format=3 uid="uid://4oajk3s4hoip"]
 
 [ext_resource type="Script" uid="uid://xrccn47qg45a" path="res://entities/city/consumable/consumable_resource.gd" id="1_tlldw"]
+[ext_resource type="Script" uid="uid://u41v00e1t7lu" path="res://entities/city/consumable/consumable_cause_resource.gd" id="2_xduu6"]
+[ext_resource type="Script" uid="uid://75nfeq5gsosb" path="res://entities/city/consumable/consumable_ore_resource.gd" id="3_r4x1l"]
 [ext_resource type="Script" uid="uid://cgomrwnc7d6de" path="res://entities/city/worker/worker_resource.gd" id="4_rt12b"]
+
+[sub_resource type="Resource" id="Resource_sa5ny"]
+script = ExtResource("2_xduu6")
+type = 7
+metadata/_custom_type_script = "uid://u41v00e1t7lu"
+
+[sub_resource type="Resource" id="Resource_7c5ek"]
+script = ExtResource("3_r4x1l")
+metadata/_custom_type_script = "uid://75nfeq5gsosb"
 
 [resource]
 script = ExtResource("4_rt12b")
 career = 12
+inputs = Array[ExtResource("1_tlldw")]([SubResource("Resource_sa5ny"), SubResource("Resource_7c5ek")])
 metadata/_custom_type_script = "uid://cgomrwnc7d6de"

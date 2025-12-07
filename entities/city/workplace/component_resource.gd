@@ -8,9 +8,3 @@ extends Resource
 	set(value_):
 		default_value = value_
 		current_value = default_value
-
-
-#func _init(type_: State.Component, default_value_: float) -> void:
-	#type = type_
-	#default_value = default_value_
-	#current_value = default_value

@@ -7,6 +7,9 @@ extends PanelContainer
 	set(value_):
 		type = value_
 		%TypeLabel.text = Catalog.token_to_string[type]
+		
+		if Catalog.GOLEMS.has(type):
+			%TypeLabel.text = "golem " + Catalog.token_to_string[type]
 @export var value: float:
 	set(value_):
 		value = value_
